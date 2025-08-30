@@ -1,0 +1,45 @@
+version: '3.8'
+
+services:
+  botta-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        - MONGODB_URI=${MONGODB_URI}
+        - DATABASE_NAME=${DATABASE_NAME}
+        - SIGNER_PRIVATE_KEY=${SIGNER_PRIVATE_KEY}
+        - NEXT_PUBLIC_TWITTER_CLIENT_ID=${NEXT_PUBLIC_TWITTER_CLIENT_ID}
+        - TWITTER_CLIENT_SECRET=${TWITTER_CLIENT_SECRET}
+        - NEXT_PUBLIC_REDIRECT_URI=${NEXT_PUBLIC_REDIRECT_URI}
+        - BASE_SEPOLIA_RPC_URL=${BASE_SEPOLIA_RPC_URL}
+        - BASE_MAINNET_RPC_URL=${BASE_MAINNET_RPC_URL}
+        - NEXT_PUBLIC_AIRDROP_VAULT_SEPOLIA=${NEXT_PUBLIC_AIRDROP_VAULT_SEPOLIA}
+        - NEXT_PUBLIC_ERC20_TOKEN_SEPOLIA=${NEXT_PUBLIC_ERC20_TOKEN_SEPOLIA}
+        - NEXT_PUBLIC_AIRDROP_VAULT_MAINNET=${NEXT_PUBLIC_AIRDROP_VAULT_MAINNET}
+        - NEXT_PUBLIC_ERC20_TOKEN_MAINNET=${NEXT_PUBLIC_ERC20_TOKEN_MAINNET}
+        - NEXT_PUBLIC_DEPLOYMENT=${NEXT_PUBLIC_DEPLOYMENT}
+        - NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID=${NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID}
+        - NEXT_PUBLIC_APP_URL=${NEXT_PUBLIC_APP_URL}
+        - NEXT_PUBLIC_TURNSTILE_SITE_KEY=${NEXT_PUBLIC_TURNSTILE_SITE_KEY}
+        - TURNSTILE_SECRET_KEY=${TURNSTILE_SECRET_KEY}
+    container_name: botta-webapp
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - HOSTNAME=0.0.0.0
+    env_file:
+      - .env
+    healthcheck:
+      test: ["CMD-SHELL", "wget --no-verbose --tries=1 --spider http://localhost:3000 || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

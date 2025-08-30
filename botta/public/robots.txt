@@ -1,0 +1,279 @@
+# Robots.txt - Optimized for SEO and crawler accessibility
+# Allow all legitimate bots to access public content while protecting sensitive areas
+# Last updated: 2025-08-21
+
+# Default rules for all crawlers
+User-agent: *
+Allow: /
+Allow: /tokenomics
+Allow: /roadmap
+Allow: /faqs
+Allow: /bottawall
+Allow: /images/
+Allow: /icons/
+Allow: /fonts/
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /private/
+Crawl-delay: 1
+
+User-agent: Twitterbot
+Allow: /
+Allow: /tokenomics
+Allow: /roadmap
+Allow: /faqs
+Allow: /bottawall
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/auth/twitter
+
+User-agent: LinkedInBot
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/auth/twitter
+
+User-agent: PinterestBot
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/auth/twitter
+
+User-agent: redditbot
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/auth/twitter
+
+User-agent: WhatsApp
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/auth/twitter
+
+User-agent: TelegramBot
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/auth/twitter
+
+User-agent: DiscordBot
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/auth/twitter
+
+User-agent: AppleBot
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/auth/twitter
+
+User-agent: ia_archiver
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/auth/twitter
+
+User-agent: SemrushBot
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/auth/twitter
+
+User-agent: AhrefsBot
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/auth/twitter
+
+User-agent: MJ12bot
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/auth/twitter
+
+User-agent: DotBot
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/auth/twitter
+
+# Allow crawling tools for legitimate purposes
+User-agent: wget
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+User-agent: curl
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+User-agent: Python-urllib
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+User-agent: Python-requests
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+User-agent: Java
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+User-agent: Go-http-client
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+User-agent: okhttp
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+User-agent: Apache-HttpClient
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+User-agent: node-fetch
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+User-agent: axios
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+# Allow headless browsers and automation tools for testing
+User-agent: HeadlessChrome
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+User-agent: Chrome-Lighthouse
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+User-agent: Puppeteer
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+User-agent: PhantomJS
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+User-agent: SlimerJS
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+User-agent: Selenium
+Allow: /
+Disallow: /airdrop
+Disallow: /referrals
+
+# Major search engines - prioritized access
+User-agent: Googlebot
+Allow: /
+Allow: /tokenomics
+Allow: /roadmap
+Allow: /faqs
+Allow: /bottawall
+Allow: /images/
+Allow: /icons/
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/
+Crawl-delay: 0.5
+
+User-agent: Bingbot
+Allow: /
+Allow: /tokenomics
+Allow: /roadmap
+Allow: /faqs
+Allow: /bottawall
+Allow: /images/
+Allow: /icons/
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/
+Crawl-delay: 1
+
+User-agent: Slurp
+Allow: /
+Allow: /tokenomics
+Allow: /roadmap
+Allow: /faqs
+Allow: /bottawall
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/
+
+User-agent: DuckDuckBot
+Allow: /
+Allow: /tokenomics
+Allow: /roadmap
+Allow: /faqs
+Allow: /bottawall
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/
+
+# AI and ML crawlers
+User-agent: GPTBot
+Allow: /
+Allow: /tokenomics
+Allow: /roadmap
+Allow: /faqs
+Allow: /bottawall
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Allow: /tokenomics
+Allow: /roadmap
+Allow: /faqs
+Allow: /bottawall
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/
+
+User-agent: Claude-Web
+Allow: /
+Allow: /tokenomics
+Allow: /roadmap
+Allow: /faqs
+Allow: /bottawall
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /tokenomics
+Allow: /roadmap
+Allow: /faqs
+Allow: /bottawall
+Disallow: /airdrop
+Disallow: /referrals
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://bottacoin.com/sitemap.xml
+
+# Contact information for legitimate inquiries
+# Contact: contact@bottacoin.com
